@@ -1,0 +1,77 @@
+*{box-sizing:border-box}
+:root{--pine:#136452;--line:#d6dcd5;--ink:#192e29}
+body{background:#fcfbf7;color:var(--ink);width:min(1040px,88%);margin:auto;font:17px/1.65 "Segoe UI",sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a,summary{color:var(--pine);text-decoration:none;font-weight:550;cursor:pointer}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+header,footer,nav,.brand,.heading,.social,.social a,.actions{display:flex;align-items:center}
+header,footer,.heading{justify-content:space-between}
+header{height:94px;border-bottom:1px solid var(--line)}
+.brand{font: bold 23px Georgia;letter-spacing:-.7px;gap:12px;color:var(--ink)}
+.brand img{width:34px}
+nav{gap:36px;font-size:16px}
+nav a{color:#384440;position:relative;font-weight:500}
+[aria-current]{color:var(--pine);font-weight:650}
+[aria-current]:after{content:"";position:absolute;bottom:-8px;left:0;right:0;height:2px;background:currentColor}
+main{padding:62px 0 80px;flex:1}
+h1,h2,h3{font-family:Georgia,serif;margin:0;font-weight:400;line-height:1.22;letter-spacing:-.035em;color:var(--ink)}
+h1{font-size:clamp(42px,5vw,58px);margin-bottom:38px}
+h2{font-size:34px}
+h3{font-size:24px;letter-spacing:-.018em;margin-bottom:7px}
+.intro{display:grid;grid-template-columns:60% 34%;align-items:center;justify-content:space-between;margin-bottom:68px}
+.intro h1{font-size:clamp(60px,6vw,80px);letter-spacing:-.055em}
+.role{color:var(--pine);font-size:19px;font-weight:500;margin:4px 0 25px}
+p{color:#354540;margin:16px 0}
+.intro p{font-size:18px}
+.social{gap:25px;flex-wrap:wrap;margin-top:30px;font-size:15px}
+.social a{gap:7px}
+.social svg{width:19px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.portrait{position:relative;display:grid;place-items:center}
+.portrait:before{content:"";background:url(mesh.svg) center/contain no-repeat;position:absolute;width:126%;height:132%;z-index:-1}
+.portrait img{width:70%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:6px}
+.heading{gap:14px;font-size:15px}
+.heading h1,.intro h1{margin:0}
+.heading,h2{margin-bottom:20px}
+.heading h2{margin:0}
+article{border-top:1px solid var(--line);padding:27px 0;display:grid;grid-template-columns:18% 1fr;color:#58625d;font-size:16px}
+article>div{min-width:0}
+strong{color:var(--ink);font-weight:600}
+.venue{font-size:15px;color:var(--pine);font-weight:650;line-height:1.9}
+.venue span{display:block;color:#66746d;font-weight:400}
+.actions{gap:20px;font-size:14px;margin-top:10px;align-items:baseline;position:relative}
+details[open]{display:contents}
+.actions:has(details[open]){flex-wrap:wrap;row-gap:5px}
+pre{width:100%;white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2ed;padding:16px;margin:6px 0;font-size:13px}
+.cv section{margin:48px 0 12px}
+.cv h3{font:600 1.16em/1.35 "Segoe UI",sans-serif;letter-spacing:-.01em;margin-bottom:4px}
+.cv article{color:#384b43}
+.cv .note{margin:5px 0 0;font-weight:300;font-style:italic;color:#465b53}
+.download{border:1px solid;border-radius:5px;padding:8px 15px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#59685f;font-size:14px}
+@media(max-width:900px){
+.social{gap:13px}
+.intro p,.role{font-size:16px}
+.portrait img{width:80%}
+nav{gap:22px}
+article{grid-template-columns:150px 1fr}
+}
+@media(max-width:730px){
+header{height:auto;flex-direction:column;padding:22px 0;gap:17px}
+nav{width:100%;justify-content:space-between;gap:8px;font-size:15px}
+main{padding:38px 0 50px}
+.intro{display:block;position:relative;margin-bottom:44px}
+.intro h1{font-size:clamp(34px,9vw,52px)}
+.role{width:63%;font-size:15px;line-height:1.45;margin:8px 0 30px}
+.portrait{position:absolute;right:0;top:0;width:30%;max-width:113px}
+.portrait:before{width:130%}
+.social{display:grid;grid-template-columns:auto 1fr;gap:12px 30px;margin-top:22px}
+article{display:block;padding:22px 0;font-size:15px}
+.venue span{display:inline;margin-left:8px}
+.venue{margin-bottom:7px;font-size:14px}
+h2{font-size:27px}
+h3{font-size:21px}
+.heading{font-size:14px;flex-wrap:wrap;gap:6px}
+.heading a{white-space:nowrap}
+footer{font-size:12px}
+}
+@media(min-width:420px) and (max-width:730px){.role{min-height:62px}}
+article:target{scroll-margin-top:2rem;background:#edf3ed} #posts a{font:21px/1.35 Georgia,serif;color:var(--ink)}
